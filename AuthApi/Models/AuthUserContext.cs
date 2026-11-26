@@ -13,6 +13,7 @@ public partial class AuthUserContext : DbContext
     public AuthUserContext(DbContextOptions<AuthUserContext> options)
         : base(options)
     {
+        Database.EnsureCreated();
     }
 
     public virtual DbSet<Role> Roles { get; set; }
